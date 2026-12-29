@@ -1,0 +1,64 @@
+{
+  "name": "dsh-prompt-tag-box",
+  "version": "1.0.0",
+  "description": "Prompt tag box for DeepSeek Harness (DSH): put frequently used prompt sentences on colored tag papers inside one \"prompt tag box\" section in the right session panel; click a tag to send that prompt to the current conversation; add / edit / reorder / delete / filter tags, stored locally. 常用提示词标签盒：把经常用到的提示句做成一张张标签纸，全部放进右侧会话面板「提示词标签盒」；点哪张标签纸，就把那句提示词发到当前对话；支持新增、编辑、调序、删除、筛选，本地保存。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "screenshots.json",
+    "assets"
+  ],
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "prompt",
+    "prompt-tag",
+    "prompt-box",
+    "prompt-template",
+    "quick-send",
+    "workflow",
+    "常用提示词",
+    "提示词标签盒",
+    "标签纸"
+  ],
+  "license": "MIT",
+  "author": "煜坤仁兄",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zhangyukum/dsh-prompt-tag-box"
+  },
+  "homepage": "https://github.com/zhangyukum/dsh-prompt-tag-box#readme",
+  "bugs": {
+    "url": "https://github.com/zhangyukum/dsh-prompt-tag-box/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "engines": {
+    "dsh": ">=0.4.0-rc.1 <0.5.0-0",
+    "node": ">=18"
+  }
+}
