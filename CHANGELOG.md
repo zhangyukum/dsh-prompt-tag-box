@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 — 2027-01-02
+
+- 兼容性：插件依赖声明 `inject` 增加 `webServer`，与面板路由使用的宿主服务对齐（DSH 0.4.0-rc.1）；无行为/配置变更，不改变既有数据。
+
 ## 1.0.0 — 2026-12-29
 
 - First release: **常用提示词标签盒**（prompt tag box）— put frequently used prompt sentences on colored tag papers inside one box in the right session panel (`conversation.session.panel.section`, id `prompt-tag-box`, order 6, label `提示词标签盒`).

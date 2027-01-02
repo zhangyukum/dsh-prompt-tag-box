@@ -200,7 +200,7 @@ window.__ModuleLoader__.load({
     return {
       inject: ['slots'],
       apply(ctx) {
-        try { window.__dshPromptTagBox = { version: '1.0.0' }; window.dispatchEvent(new Event('dsh-prompt-tag-box-ready')) } catch (e) {}
+        try { window.__dshPromptTagBox = { version: '1.0.1' }; window.dispatchEvent(new Event('dsh-prompt-tag-box-ready')) } catch (e) {}
         ctx.slots.inject('conversation.session.panel.section', () => ctx.slots.register({
           name: 'conversation.session.panel.section', id: 'prompt-tag-box', order: 6, label: '提示词标签盒',
         }, (props) => h(PromptTagBox, Object.assign({}, props, { _ctx: ctx }))))
